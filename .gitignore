@@ -1,0 +1,17 @@
+# This portfolio repository intentionally contains documentation only.
+.env
+.env.*
+!.env.example
+node_modules/
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+*.pem
+*.key
+*service-account*.json
+*serviceAccount*.json
+database-export/
+emulator-data/
+.DS_Store
+desktop.ini
